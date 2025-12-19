@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+
+# Virtual Environments
+venv/
+.venv/
+env/
+
+# Environment Variables
+.env
+
+# ChromaDB
+chroma_db/
+
+# VS Code
+.vscode/
+
+# PDF Documents (Optional, if you don't want to track them)
+# docs/
+# *.pdf

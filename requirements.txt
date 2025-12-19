@@ -1,0 +1,7 @@
+PyPDF2
+nltk
+sentence-transformers
+chromadb
+google-generativeai
+gradio
+python-dotenv
